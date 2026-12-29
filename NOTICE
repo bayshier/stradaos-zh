@@ -1,0 +1,53 @@
+StradaOS — 中文 README 翻译版
+=============================
+
+上游项目: StradaOS — A new lease on life for your vehicle's Android screen
+上游地址: https://github.com/lordnordic-debug/StradaOS
+上游作者: lordnordic-debug 及贡献者
+上游许可证: GNU General Public License v3.0 (GPL-3.0)
+原文语言: 西班牙语（README.md）；英文版（README.en.md）为译文依据
+翻译锚定版本: d2c41f9b1fa7
+
+本仓库内容
+----------
+
+1. README.md    —— 依据上游 README.en.md 的中文翻译（顶部附翻译说明与三条实情澄清）。
+2. LICENSE      —— GPL-3.0 许可证原文，逐字保留，未作任何修改。
+3. NOTICE       —— 本文件。
+4. docs/        —— 上游 docs/readme/en/ 与 docs/play/link/ 下的演示图片，
+                   原样转载（共 20 个文件，约 1.6 MB），版权归原作者。
+
+本仓库**不包含上游任何源代码**，仅为 README 中文导读。文中指向上游文件、
+文档、PRIVACY.md、CONTRIBUTING.md 的链接均已改写为该提交下的 GitHub 绝对地址。
+
+三点必须澄清（原文与译注均已写明）
+----------------------------------
+
+1. StradaOS 不是操作系统。「OS」是 Open Source（开源）的缩写，它是一个
+   launcher（桌面）APK：装上去只换界面，不刷机、不碰系统，可随时卸载还原。
+2. CarPlay / Android Auto 在 StradaOS 中只是「入口按钮」。真正的协议支持
+   依赖车机原厂自带功能，或第三方项目 Open Headunit（GPL-3.0，独立项目）。
+3. 网传「豆包可帮忙部署、生成 APK」与上游无关。上游在 GitHub Releases 与
+   Google Play 均提供现成 APK，不需要任何人生成。
+
+上游安全提示（原文照译）
+------------------------
+
+上游 README 顶部有 WARNING：StradaOS 免费且不出售，官方来源只有 Google Play、
+GitHub 仓库与 stradaos.org。**stradaos.com 不是官方站点**，尽管它自称官方并
+售卖所谓的「StradaOS Pro」。若有人向你收费，请向上游 issue 反馈。
+
+闭源组件说明
+------------
+
+StradaOS Link（手机投屏到车机）为闭源组件，上游明示「su código es cerrado」。
+本翻译仓库不包含其任何代码或二进制。
+
+GPL-3.0 说明
+------------
+
+上游采用 GPL-3.0。本翻译版保留 LICENSE 原文；转载图片版权归原作者，仅用于
+介绍该项目。译者对译文本身不主张额外限制。
+
+中文翻译版维护者: Easin (bayshier) — https://github.com/bayshier
+翻译版仓库: https://github.com/bayshier/stradaos-zh
